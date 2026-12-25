@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Anime banner" width="100%">
+<img src="maid-banner.jpeg" alt="Anime banner" width="100%">
 
 # Hi there, I'm Adri Kusuma 👋
 
